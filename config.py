@@ -27,7 +27,7 @@ NUM_LANDMARKS = len(LIP_INDICES)      # 21
 FEATURE_DIM   = NUM_LANDMARKS * 3    # 21 × (x, y, z) = 63
 
 # ── Camera ─────────────────────────────────────────────────────────────────────
-CAMERA_INDEX = 1        # 0 = built-in laptop cam | 1 = first external camera
+CAMERA_INDEX = 0        # 0 = built-in laptop cam | 1 = first external camera
 MIN_FRAMES   = 8        # recordings shorter than this are rejected
 
 # ── Sequence Normalisation ─────────────────────────────────────────────────────
