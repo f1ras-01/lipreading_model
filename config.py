@@ -1,6 +1,6 @@
 # ╔══════════════════════════════════════════════════════════════════════════════╗
-# ║                    config.py — Central Configuration                        ║
-# ║         Edit this file to control every aspect of the project.              ║
+# ║                    config.py — Central Configuration                         ║
+# ║         Edit this file to control every aspect of the project.               ║
 # ╚══════════════════════════════════════════════════════════════════════════════╝
 
 from pathlib import Path

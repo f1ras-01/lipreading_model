@@ -148,7 +148,7 @@ print("  ───────────────────────�
 cap = cv2.VideoCapture(CAMERA_INDEX)
 if not cap.isOpened():
     print(f"  ERROR: Cannot open camera {CAMERA_INDEX}.")
-    print("  Edit CAMERA_INDEX in config.py  (run the camera-finder snippet first).")
+    print("  Edit CAMERA_INDEX in config.py  (0 = built-in, 1 = external, ...)")
     sys.exit(1)
 
 # ══════════════════════════════════════════════════════════════════════════════
