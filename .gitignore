@@ -1,0 +1,88 @@
+
+
+# ── Managed project output folders ───────────────────────────────────────────
+#  Ignore everything inside each folder but keep the folder itself via .gitkeep
+
+
+# ── Dataset─────────
+LipData/*
+!LipData/.gitkeep
+
+checkpoints/*
+!checkpoints/.gitkeep
+
+plots/*
+!plots/.gitkeep
+
+logs/*
+!logs/.gitkeep
+
+# ── Catch-all for any stray large binary artefacts at the project root ────────
+*.pkl
+*.npy
+*.npz
+*.h5
+*.keras
+*.pb
+*.ps1
+saved_model/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# ── Jupyter / IPython ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Distribution / packaging ──────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+
+# ── Testing / coverage ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── IDE & editor ──────────────────────────────────────────────────────────────
+.vscode/
+*.code-workspace
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# ── OS artefacts ──────────────────────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# ── Secrets ───────────────────────────────────────────────────────────────────
+*.pem
+*.key
+secrets.py
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.orig
+tmp/
+temp/
+scratch/
