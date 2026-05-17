@@ -7,9 +7,10 @@ from pathlib import Path
 
 # ── Vocabulary ─────────────────────────────────────────────────────────────────
 WORDS = [
-    "hello", "no", "stop", "help", "play",
-    "pause", "forward", "backward", "please", "thanks"
+    "hello", "no", "salem", "help", "chokran",
+    "pause"
 ]
+#"forward", "backward", "please", "thanks"]
 
 # ── Data Layout ────────────────────────────────────────────────────────────────
 DATA_PATH           = Path("LipData")

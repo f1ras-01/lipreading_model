@@ -149,6 +149,7 @@ cap = cv2.VideoCapture(CAMERA_INDEX)
 if not cap.isOpened():
     print(f"  ERROR: Cannot open camera {CAMERA_INDEX}.")
     print("  Edit CAMERA_INDEX in config.py  (0 = built-in, 1 = external, ...)")
+
     sys.exit(1)
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -272,7 +273,7 @@ for word in WORDS:
             draw_ui(frame, word, speaker, target_idx, session_done,
                     recording, len(seq))
             cv2.imshow(f"Lip Data Studio  —  Speaker {speaker}", frame)
-
+        
         # ── Handle action ──────────────────────────────────────────────────────
         if action == 'quit':
             cap.release()
